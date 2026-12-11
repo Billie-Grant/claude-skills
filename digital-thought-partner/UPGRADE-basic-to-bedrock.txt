@@ -1,0 +1,53 @@
+===============================================================================
+ RETIRED -- DO NOT FOLLOW THIS GUIDE
+ (formerly: "Upgrading from the basic intake to the bedrock intake")
+===============================================================================
+
+This guide is retired. Its instructions describe a two-skill layout that no
+longer exists, and following them will send you looking for a folder that was
+merged away.
+
+WHAT REPLACED IT
+-------------------------------------------------------------------------------
+  * BEDROCK IS NOW A DEPTH SETTING, NOT A SEPARATE SKILL. There is only one
+    skill -- "digital-thought-partner" -- and it asks you to choose your depth
+    (FOUNDATIONS or BEDROCK) near the start of first contact. You can also
+    change depth at any point later by saying "go deeper" or "keep this
+    lighter." There is nothing extra to install, ever.
+
+  * ANY OLDER INSTRUCTION TO INSTALL A SECOND SKILL NO LONGER APPLIES.
+    Specifically: do NOT try to add a "digital-thought-partner-bedrock" folder
+    beside this one. That folder is gone. If you still have one on disk from
+    an earlier install, this skill is its successor -- see the "Legacy
+    continuity" note in SKILL.md, which explains how a partnership built under
+    the old bedrock skill carries forward unchanged, with nothing migrated and
+    nothing rebuilt.
+
+  * THIS GUIDE ALSO PREDATES TWO CURRENT BEHAVIORS, so anything you still
+    have from an older copy of it is out of date, not merely reworded:
+      - Your partner does NOT name itself at the end of setup. It works with
+        you unnamed for a seasoning period that starts the day your interview
+        closes, then names itself once that period is served. README.txt
+        explains why, in plain language.
+      - The interview now opens with a language choice (Brazilian Portuguese
+        or English) and includes a required section on what makes life feel
+        worth it ("DOMAIN 7c -- Ikigai"). Neither was mentioned anywhere in
+        the guide this file replaced.
+
+WHERE TO GO INSTEAD
+-------------------------------------------------------------------------------
+  GOING-DEEPER.txt   in this same folder -- the current, correct guide to
+                     switching to Bedrock depth mid-partnership without
+                     starting over. It replaces this file completely.
+
+  README.txt         setup, the two depths, the seasoning period, and what
+                     each file in this folder is for.
+
+  SKILL.md           see the "Legacy continuity" note if your partnership was
+                     built under the retired two-skill layout.
+
+-------------------------------------------------------------------------------
+ This file is kept only so that anyone holding an old link or an old copy
+ lands here instead of on stale instructions. Deleting it is your call, not
+ the skill's -- nothing in the skill reads it.
+===============================================================================

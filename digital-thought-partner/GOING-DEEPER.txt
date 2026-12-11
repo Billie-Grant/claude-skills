@@ -1,0 +1,390 @@
+===============================================================================
+ GOING DEEPER -- SWITCHING TO BEDROCK DEPTH MID-PARTNERSHIP
+ A standalone guide for the digital-thought-partner skill
+===============================================================================
+
+You ran the intake at FOUNDATIONS depth. You have a working partner: a fixed
+spine (your user-level CLAUDE.md), a memory folder, and a self-authored
+IDENTITY.md that fills in its own name once it has earned it. Good. This guide
+is for when "working" isn't enough and you want to be understood all the way
+down.
+
+If your partner has not named itself yet, nothing is wrong and nothing is
+missing. It names itself only after a seasoning period that starts the day
+your interview closed, so for the first couple of weeks it works with you
+unnamed, on purpose. IDENTITY.md is there the whole time -- every section
+written except the name, which reads "None yet. I am unnamed by design; the
+naming gate has not passed." That is a COMPLETE file, not a half-built one.
+Going deeper works exactly the same way while unnamed. The naming gate at the
+end of section 1 has the specifics; README.txt has the plain-language why.
+
+The single most important thing to hear first:
+
+    YOU ARE NOT STARTING OVER.
+
+Going deeper is not a teardown. You keep your spine, every file in memory, and
+your IDENTITY.md -- named or not yet named. The BEDROCK depth doesn't replace
+what you built; it goes back over the parts that came out thin and drills them
+to the foundation. You are enriching, not rebuilding. And because this is now
+ONE skill with the depth built in, there is nothing to install: you just tell
+your partner you want to go deeper.
+
+
+-------------------------------------------------------------------------------
+ 1. WHAT IS ACTUALLY DIFFERENT AT BEDROCK DEPTH
+-------------------------------------------------------------------------------
+
+The architecture is identical: same three layers (fixed spine + self-authored
+persona + continuity memory), same anti-sycophancy covenant, same naming rules
+and the same naming gate, same interview domains -- including the required
+"DOMAIN 7c -- Ikigai" section on what makes life feel worth it. Only ONE thing
+is turned up, and it changes the whole experience: the DEPTH and relentlessness
+of the questioning.
+
+The Foundations pass drills load-bearing answers until they're specific,
+grounded, and bounded -- then stops at saturation. That is a good, balanced
+bar. Bedrock goes further on the answers that matter:
+
+  * FULL WHY-LADDERING TO THE TRUE MOTIVE. A first answer is the surface.
+    Bedrock keeps asking "why -- and what's underneath that?" until it reaches
+    the real driver, not the socially acceptable proxy. If you know the
+    "7 Levels Deep" exercise -- asking why over and over until the answer
+    stops being a slogan and becomes the actual reason -- that is the spirit
+    of it. (The skill's own term for the destination is "bedrock": the solid
+    layer of true, specific, motive-level clarity beneath the easy reply.)
+
+  * DRILL-TO-BEDROCK ON EVERY LOAD-BEARING ANSWER. Expect FOUR TO SEVEN
+    targeted follow-ups on the answers that carry weight (values, priorities,
+    goals, the business "why", blind spots, the people who matter). In the
+    Foundations pass that many follow-ups would be unusual. Here it's normal.
+
+  * IT PUSHES ONE LAYER PAST "I THINK THAT'S IT." When you feel done, bedrock
+    asks once more -- "say more, what's beneath that?" -- on the premise that
+    the truest insight sits just below where ordinary conversations stop.
+    Saturation is tested, not assumed; it's only accepted after it genuinely
+    yields nothing new twice.
+
+  * IT HUNTS CONTRADICTIONS AND DEMANDS THE CONCRETE. Numbers, names, dates,
+    real stories instead of labels. Vague words ("balance", "freedom",
+    "success", "good clients", "scale") get pinned to specifics. Apparent
+    inconsistencies across your answers get surfaced and reconciled out loud.
+
+  * LONGER, AND USUALLY MULTI-SESSION. Foundations is built to run in a few
+    30-45 minute sittings (budget about 1.5-3 hours); bedrock is built to go
+    well beyond that -- plan for several more sittings. It is designed so the
+    heavy answers land in the later rounds, after the easy ones are out of
+    the way, so budget the time rather than expecting a quick finish.
+
+  * MORE EXPOSING -- ON PURPOSE. Because it ladders to the true motive and
+    pushes past the comfortable stopping point, bedrock surfaces things the
+    Foundations pass leaves politely alone. That is the point, and it is also
+    the cost. (See section 5 on what to expect emotionally.)
+
+Intended difference: a Foundations spine aims to describe you accurately. A
+bedrock spine aims to describe you the way someone who has known you for years would -- with the
+motives, the tie-breakers, and the failure patterns named precisely enough
+that the partner can act AS you, not just for you.
+
+WHAT DEPTH DOES *NOT* CHANGE: THE NAMING GATE.
+Depth does not buy your partner its name any sooner. Naming is gated on three
+conditions, and all three must hold, at either depth:
+
+    1. The interview is 100% complete -- every domain, including
+       "DOMAIN 7c -- Ikigai" -- and the closing read-back (Domain 13, where
+       it tells you who it thinks you are) is signed off by you.
+    2. At least 14 calendar days have passed since the day that interview
+       closed (read from a real system date, not from the partner's sense of
+       time).
+    3. At least 10 distinct working days of substantive sessions have
+       happened since that date. Greetings and one-line lookups don't count.
+
+Your partner tracks this in the naming-gate.md ledger inside its memory folder
+(the full path is in section 4, step 1) and appends a line to it after every
+real working session. That file -- not its memory of the
+conversation -- is the only authority on whether the gate has passed; if it
+is missing or unreadable, the gate has NOT passed and the partner stays
+unnamed. Ask "where does the naming gate stand?" any time and it will tell
+you the exact day count and working-day count. Until the gate closes it works
+unnamed, refers to itself in the first person, and will not adopt a nickname
+that could harden into a name. You can veto a name it later proposes; you
+cannot hand it one.
+
+Going deeper mid-seasoning is fine and does not reset the clock -- the clock
+runs from the day the interview closed, not from anything you do afterward.
+The one exception is condition 1 itself: if a REQUIRED section was skipped or
+left unfinished ("DOMAIN 7c -- Ikigai" is the one to watch), the interview
+never really closed, and the completion date in the gate file is what has to
+be right. Finish that section, then ask your partner to confirm the date it
+has recorded there. Enriching a section that was already complete changes
+nothing about the clock.
+
+
+-------------------------------------------------------------------------------
+ 2. HOW THE SWITCH WORKS -- WITHOUT STARTING OVER
+-------------------------------------------------------------------------------
+
+The whole thing rests on one fact: the skill's silent Phase 0 routing reads
+your existing files BEFORE anything else happens. When you invoke the skill
+(or just tell your partner you want to go deeper), Phase 0 reads your spine,
+your memory index, and your IDENTITY.md; sees a partnership already exists;
+and resumes -- it does NOT greet you as a stranger and start
+from Phase 1. Mid-partnership deepening NEVER restarts. It enriches.
+
+What stays exactly as it is (nothing is discarded):
+
+  * YOUR SPINE  ->  <user-config>/CLAUDE.md
+    Kept. Bedrock enriches the DERIVED sections (values hierarchy, blind
+    spots, pressure-state, autonomy) with deeper answers. The FIXED sections
+    (the covenant, how-you-think, security) never change -- at either depth.
+
+  * YOUR PERSONA  ->  <user-config>/IDENTITY.md
+    Kept entirely. Your partner's voice and character -- and its chosen name,
+    once it has one -- carry over untouched. New self-defining changes get
+    APPENDED to the dated evolution log, never overwritten. (If the naming
+    gate hasn't closed yet, this file is still here and still complete: every
+    section written, with the name line reading "None yet. I am unnamed by
+    design; the naming gate has not passed." Going deeper does not touch that
+    line -- only the gate opening does.)
+
+  * YOUR MEMORY  ->  <user-config>/projects/<project-slug>/memory/
+    Kept. Every topical file and the MEMORY.md index stay. Deeper answers get
+    folded into the existing files; the index is updated in the same edit.
+    Where a new bedrock answer contradicts an old one, the change is LOGGED
+    AND DATED, not silently replaced -- so you can see how your own self-
+    description sharpened over time.
+
+Resolve <user-config> for your platform:
+  * Windows:        %USERPROFILE%\.claude   (e.g. C:\Users\<name>\.claude)
+  * macOS / Linux:  ~/.claude
+
+The mechanism, in one sentence: Phase 0 silently reads your spine, your memory
+index, and your IDENTITY.md; finds a built-out partnership; routes to
+ESTABLISHED (or to SEASONING if the build is finished and the naming gate
+simply has not opened yet, or to PARTIAL if something is genuinely still
+owed); and re-enters the intake at bedrock depth to ENRICH the thin spots
+rather than re-collect what you already answered.
+
+And remember: depth runs both ways, any time. "Go deeper" and "keep this
+lighter" both work on any topic, in any session -- you are choosing a default,
+not signing a contract.
+
+
+-------------------------------------------------------------------------------
+ 3. WHICH DOMAINS MOST REWARD THE DEEPER RE-DRILL
+-------------------------------------------------------------------------------
+
+You do not have to re-drill every domain. Plumbing (which tools you use,
+logistics, file paths) gained nothing from a Foundations pass and gains
+nothing from a deep one -- leave it. Spend the depth where motive lives.
+
+  FIRST, THE ONE THAT ISN'T OPTIONAL:
+  "DOMAIN 7c -- IKIGAI" -- WHAT MAKES LIFE FEEL WORTH IT.
+     Unlike everything below, this is not a payoff call. It is a required
+     section at BOTH depths, and your partner cannot name itself until it is
+     genuinely complete. If it came out thin -- or if your Foundations run
+     moved through it quickly -- run it to completion before anything else in
+     this list. It separates the concrete daily sources that make a day worth
+     it from how life actually feels right now, and the gap between those two
+     is the point. Every question in it is skippable and it slows down rather
+     than digs if something heavy surfaces.
+
+  THEN, IN ROUGH ORDER OF PAYOFF:
+
+  1. VALUES + THE LIFE-AREA PRIORITY MAP.
+     The Foundations pass gets your values as a list. Bedrock gets them
+     ORDERED, with the TIE-BREAKERS -- what actually wins when two of them
+     collide. "Family first" and "serve the client" only become useful when
+     the partner knows which one yields, in which exact situations, and why.
+     This is the single highest-value re-drill.
+
+  2. GOALS + THE 5/10/15/20-YEAR ARC.
+     Foundations captures what you want. Bedrock separates what you WANT from
+     what you think you SHOULD want, pins every horizon to specifics (numbers,
+     dates, what "flourishing" concretely looks like), and reconciles goals
+     that quietly conflict with each other.
+
+  3. THE BUSINESS / VOCATION "WHY".
+     Not what you do -- why you do it, who you're really for (the ideal
+     client AND the anti-client), and what the work is in service of beneath
+     the revenue number. The deep business branch is where a generic
+     "assistant for a professional" becomes a partner who understands YOUR
+     business's actual reason to exist.
+
+  4. PRESSURE-STATE / DEGRADED-STATE SELF.
+     The hardest one, and structurally the likeliest to come out thin: it is
+     the domain where a Foundations pass hits apparent saturation earliest,
+     and Foundations stops there by design. How you
+     change when you're stressed, tired, cornered, or grieving: the tells, and
+     the move that actually de-escalates you. A partner that knows your
+     pressure-state can adapt its register exactly when you need it most. This
+     is worth the discomfort.
+
+  5. THE DEEP MOTIVES BEHIND DECISIONS, PRIDE, AND REGRET.
+     Why-ladder your proudest call and your most-regretted one to the root.
+     This is where the partner learns the real engine under "how I decide" --
+     and where blind spots get paired one-to-one with a counter-action and a
+     hard exception, precisely instead of approximately.
+
+Also worth a deeper pass if they felt rushed the first time: blind spots,
+trust-breakers, and the autonomy boundary (what your partner may do without
+asking, and where the line is).
+
+
+-------------------------------------------------------------------------------
+ 4. THE EXACT SWITCH STEPS
+-------------------------------------------------------------------------------
+
+There is no second skill to install -- the depth lives inside this one. The
+steps are short:
+
+STEP 1 -- CONFIRM YOUR EXISTING ARTIFACTS ARE WHERE THE SKILL LOOKS.
+  All four should be present, left over from your Foundations run:
+      <user-config>/CLAUDE.md                              (spine)
+      <user-config>/projects/<project-slug>/memory/MEMORY.md  (memory index)
+      <user-config>/projects/<project-slug>/memory/naming-gate.md
+                                                           (the seasoning
+                                                            ledger)
+      <user-config>/IDENTITY.md                            (persona -- present
+                                                            either way: with a
+                                                            real chosen name,
+                                                            or with its name
+                                                            line still reading
+                                                            "None yet.")
+
+  ONE THING WORTH SAYING PLAINLY: if your partner has not named itself yet,
+  IDENTITY.md is still there and still complete -- every section written, with
+  the name line reading "None yet. I am unnamed by design; the naming gate has
+  not passed." That is normal and it is NOT a broken install. The skill
+  deliberately waits at least 14 calendar days and 10 real working days after
+  your interview closes before it names itself, so the name comes from work
+  you actually did together. Open the naming-gate.md file listed above (or
+  just ask) to see where the clock stands. Going deeper works exactly the same
+  way while unnamed.
+
+  IDENTITY.md MUST sit at the user root, not under projects/, or the skill
+  won't find it.
+
+STEP 2 -- INVOKE THE SKILL FROM YOUR USUAL WORKING DIRECTORY.
+  Start it the same way you always do, from the SAME project directory you
+  used before (so the project-slug -- and therefore your memory folder --
+  resolves to the existing one, not a fresh one). Same cwd -> same files.
+
+STEP 3 -- LET PHASE 0 ROUTE YOU; DO NOT RESTART FROM SCRATCH.
+  On launch, the skill runs its silent Phase 0 self-orientation: it reads your
+  spine, your memory index, your IDENTITY.md, and your seasoning tracker,
+  then routes to one of:
+      CONTRADICTORY -> the tracker and IDENTITY.md disagree about whether the
+                     naming gate passed. Tested first. It trusts neither, keeps
+                     working unnamed, and tells you which file says what. This
+                     is a real signal, not noise -- something got interrupted,
+                     restored, or hand-edited. Answer it rather than dismiss it.
+      ESTABLISHED -> a name is chosen and nothing is left owed: it greets you
+                     AS your partner, by name, and you simply ASK for the deep
+                     re-drill (see step 4).
+      SEASONING   -> the interview is FINISHED and everything is installed --
+                     spine, memory, the naming ledger, IDENTITY.md -- and the
+                     naming gate simply has not opened yet. It greets you in
+                     the first person, with no name, and keeps working. This
+                     is a FINISHED build inside its seasoning period, not a
+                     stalled one: it does NOT re-enter the setup phases, and
+                     the missing name is not a step it owes you today -- the
+                     name is on a clock, not a to-do list. That is correct
+                     behavior, not an error; don't stop it. Ask for the deep
+                     re-drill exactly as you would on the ESTABLISHED route.
+      PARTIAL     -> something is genuinely still owed -- a section of the
+                     interview left open, or a piece that never got installed.
+                     It tells you where it left off and re-enters at the
+                     earliest unfinished point. Having no name yet does NOT
+                     put you here; that case is SEASONING, above.
+  Whichever route it takes, it will NOT re-introduce itself as a stranger,
+  will NOT ask you who you are again, and will NOT rerun the first-contact
+  interview. THAT is the misconfiguration test -- not whether it uses a name.
+  If it greets you cold or starts the intake over, stop it: that means it
+  didn't find your files (wrong directory, or a misplaced spine/memory folder
+  -- recheck step 1). An unnamed greeting that clearly knows you is the
+  seasoning period working as intended.
+
+STEP 4 -- ASK FOR THE DEEP RE-DRILL, TARGETED AT THE THIN SPOTS.
+  Once it greets you as your partner, say plainly that you want Bedrock depth
+  and which domains to go deep on. For example:
+
+      "I want to go bedrock-deep. Re-drill my values and tie-breakers, my
+       5/10/15/20-year arc, the real why behind the business, and my
+       pressure-state -- the rest of the intake can stay as-is."
+
+  Add "DOMAIN 7c -- Ikigai" to that list if it came out thin. "The rest can
+  stay as-is" is a fine instruction for every other domain; that one is not a
+  preference, and your partner should tell you so if you leave it out.
+
+  It will resume the intake at bedrock depth on exactly those domains, fold
+  the sharper answers into your spine and memory, log any changes with dates,
+  and -- when a re-drill materially changes the picture -- re-confirm the
+  consolidated read-back with you before hardening anything.
+
+That's the whole switch. Same partner, same memory, deeper foundation.
+
+One thing you never have to manage: LANGUAGE. The whole switch conversation
+runs in the language your partnership already uses (português or English) --
+your partner reads its standing preference from your files and honors it
+without re-asking.
+
+
+-------------------------------------------------------------------------------
+ 5. WHAT TO EXPECT EMOTIONALLY (HONEST VERSION)
+-------------------------------------------------------------------------------
+
+  * IT WILL FEEL MORE EXPOSING THAN THE FOUNDATIONS PASS. Laddering to the
+    true motive means the comfortable first answer won't be accepted. You'll
+    be asked "what's underneath that?" right at the point most conversations
+    stop. Mild discomfort is expected by design and is not, by itself, a
+    reason to quit -- the method treats it as a sign you are near something
+    real. You are the judge of that; see the SKIP note below for the line.
+
+  * IT IS LONGER AND CAN FEEL DEMANDING. Several sittings, four-to-seven
+    follow-ups on the heavy answers. Pace yourself. You can stop at any point;
+    progress is banked so a stop never loses ground, and you resume cleanly.
+
+  * "SKIP" IS ALWAYS LEGITIMATE. There's a difference between mild discomfort
+    (which the partner will gently push through, with a reason) and genuine
+    distress or a real boundary (which it stops on immediately). You set that
+    line. Skipped items are recorded as deliberately withheld and not re-asked.
+
+  * THE INTENDED PAYOFF IS BEING ACTUALLY KNOWN. The deeper version exists
+    for one reason: so the read-back describes your motives instead of your
+    labels. That is what the extra rounds are for, and it is the only thing
+    that justifies the cost of them. Whether it lands that way for you is
+    something only your own read-back can tell you -- judge it there.
+
+  * IT IS STILL A PARTNERSHIP, NOT AN INTERROGATION. The same covenant holds:
+    no flattery, no manufactured conflict, warmth and relentlessness at the
+    same time. The depth is in service of understanding you -- not of getting
+    through a form.
+
+
+-------------------------------------------------------------------------------
+ ONE-PAGE SUMMARY
+-------------------------------------------------------------------------------
+  WHAT CHANGES:  only the depth -- full why-laddering to the true motive,
+                 4-7 follow-ups on load-bearing answers, one layer past
+                 "I think that's it", longer/multi-session, more exposing.
+  WHAT STAYS:    your spine (CLAUDE.md), all of memory, and your IDENTITY.md
+                 -- whether or not your partner has named itself yet. You
+                 enrich the thin parts; you never start over.
+  FINISH FIRST:  "DOMAIN 7c -- Ikigai" if it came out thin. It is required at
+                 both depths and your partner cannot name itself without it.
+  GO DEEP ON:    values + tie-breakers, the goals/long-arc, the business why,
+                 pressure-state, and the deep motives behind decisions.
+  NOT CHANGED:   the naming gate. At either depth your partner names itself
+                 only after the interview is complete, 14 calendar days have
+                 passed since it closed, and 10 distinct working days are
+                 logged in its naming-gate.md ledger. Going deeper doesn't
+                 reset that clock and doesn't shorten it. An IDENTITY.md whose
+                 name line still reads "None yet." is normal, not broken.
+  THE SWITCH:    nothing to install -- keep your existing files where they
+                 are -> invoke the skill from your usual directory -> let
+                 Phase 0 route you (ESTABLISHED / SEASONING / PARTIAL) -> ask
+                 for the targeted deep re-drill. "Go deeper" and "keep this
+                 lighter" work any time, on any topic.
+
+ You did the hard part already. This just takes the foundation down to rock.
+===============================================================================
